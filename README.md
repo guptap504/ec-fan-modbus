@@ -1,4 +1,4 @@
-# zen-fan-modbus
+# ec-fan-modbus
 
 A small Python driver and interactive console for controlling a Zen Motors EC fan over Modbus RTU (RS485).
 

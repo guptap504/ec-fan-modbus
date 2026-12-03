@@ -1,5 +1,5 @@
 [project]
-name = "zen-fan-modbus"
+name = "ec-fan-modbus"
 version = "0.1.0"
 description = "Modbus RTU driver and interactive console for Zen Motors EC fans"
 readme = "README.md"
