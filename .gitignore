@@ -13,5 +13,5 @@ venv/
 # Tool caches
 .ruff_cache/
 
-# Local gateway config (contains Wi-Fi credentials) - see config.example.json
+# Local gateway config (contains Wi-Fi credentials)
 config.json

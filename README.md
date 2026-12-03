@@ -125,9 +125,3 @@ Fault status bits:
 | 12 | Bus voltage low |
 | 13 | Input voltage low |
 | 14 | Input voltage high |
-
-## Gateway config example
-
-`config.example.json` holds the same register list in the JSON format of a Wi-Fi Modbus-to-MQTT gateway. The Python code does not read it. Its `start_addr` values are one higher than the addresses above (for example Set speed is `53250`, which is `0xD001 + 1`).
-
-To use it, copy it to `config.json` and fill in your Wi-Fi and MQTT details. `config.json` is git-ignored so credentials stay out of the repository.
